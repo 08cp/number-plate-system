@@ -20,6 +20,7 @@ Database: SQLite
 Frontend: HTML5, CSS3, JavaScript
 
 ⚙️ Installation & Setup
+
 1️⃣ Clone Repository
 git clone https://github.com/your-username/number-plate-system.git
 cd number-plate-system
