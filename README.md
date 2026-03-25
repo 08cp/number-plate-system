@@ -23,8 +23,10 @@ Frontend: HTML5, CSS3, JavaScript
 1️⃣ Clone Repository
 git clone https://github.com/your-username/number-plate-system.git
 cd number-plate-system
+
 2️⃣ Install Requirements
 pip install -r requirements.txt
+
 3️⃣ Run Application
 python app.py
 
