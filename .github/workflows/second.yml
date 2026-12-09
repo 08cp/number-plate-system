@@ -1,0 +1,6 @@
+name: Second  CI
+
+on:
+    push
+
+    
